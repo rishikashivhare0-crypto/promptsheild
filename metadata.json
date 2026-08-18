@@ -1,0 +1,6 @@
+{
+  "name": "PromptShield",
+  "description": "AI Prompt Injection Defense, Red Teaming, Vulnerability Scanner & System Prompt Guard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
